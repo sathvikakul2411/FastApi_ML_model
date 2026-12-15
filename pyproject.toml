@@ -1,0 +1,26 @@
+[project]
+name = "fastapi2"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Akula sathvik", email = "sathvikakula971@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi>=0.168.1",
+    "ipykernel>=7.4.0",
+    "numpy>=2.5.5",
+    "pandas>=3.1.2",
+    "pydantic>=2.14.4",
+    "scikit-learn>=1.10.0",
+    "streamlit>=1.68.0",
+    "uvicorn>=0.57.0",
+]
+
+[project.scripts]
+fastapi2 = "fastapi2:main"
+
+[build-system]
+requires = ["uv_build>=0.12.5,<0.13.0"]
+build-backend = "uv_build"
