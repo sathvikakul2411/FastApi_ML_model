@@ -36,7 +36,7 @@ def predict_premium(data: UserInput):
 
         prediction = predict_output(user_input)
 
-        return JSONResponse(status_code=200, content={'response': prediction})
+        return prediction
     
     except Exception as e:
 
